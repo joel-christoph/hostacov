@@ -4,6 +4,4 @@ Website of "AI, Power and Cooperation", a one-week writing residency at Château
 
 The website: https://joel-christoph.github.io/hostacov/
 
-To change something, upload the new file with the same name: https://github.com/joel-christoph/hostacov/upload/main
-
 The fonts have the SIL Open Font License (fonts-licence.txt). Questions: team@10billion.org
