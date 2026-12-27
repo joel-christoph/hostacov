@@ -1,1 +1,1 @@
-The website has a new address: https://hostacov.github.io/
+The website has a new address: https://winterresidency.org/
